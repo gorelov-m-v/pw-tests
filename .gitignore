@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+allure-results/
+allure-report/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.idea/
+.mcp.json
+.playwright-mcp/
+.claude/

@@ -1,0 +1,47 @@
+{
+  "name": "pw-tests",
+  "version": "1.0.0",
+  "description": "Playwright test automation framework with POM, App Actions, and hybrid API + UI testing",
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "pom",
+    "e2e"
+  ],
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test --project=e2e",
+    "test:practice": "playwright test --project=practice",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:critical": "playwright test --grep @critical",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results -o allure-report --clean",
+    "allure:open": "allure open allure-report",
+    "allure:report": "allure generate allure-results -o allure-report --clean && allure open allure-report",
+    "clean": "rimraf allure-results allure-report test-results playwright-report",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\" \"*.config.*\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\" \"*.config.*\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@faker-js/faker": "^9.4.0",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^25.2.3",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.5",
+    "dotenv": "^16.4.0",
+    "eslint": "^9.0.0",
+    "eslint-plugin-playwright": "^2.1.0",
+    "prettier": "^3.0.0",
+    "rimraf": "^6.1.3",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
